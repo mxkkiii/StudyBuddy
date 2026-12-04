@@ -36,7 +36,8 @@ Students likewise lack a convenient means of assessing the consequences of a dec
 
 ## Project Objectives
 
-**General objective:** To develop a Java-based application that helps college students organize, prioritize, schedule, and monitor their academic tasks, while allowing them to simulate possible schedule changes before committing to them.
+**General objective:** 
+To develop a Java-based application that helps college students organize, prioritize, schedule, and monitor their academic tasks, while allowing them to simulate possible schedule changes before committing to them.
 
 **Specific objectives:**
 
@@ -80,7 +81,7 @@ Students likewise lack a convenient means of assessing the consequences of a dec
 | Technology | Purpose |
 | --- | --- |
 | **Java (JDK 11 or newer)** | Main application: model, scheduling, simulation, and storage logic. |
-| **Java Swing** | Graphical user interface (dark-themed desktop interface). |
+| **Java Swing** | Graphical user interface. |
 | **Python 3** | Weekly progress report script, launched from Java through `ProcessBuilder`. |
 | **CSV / text files** | Local data storage using `FileWriter` and `BufferedReader`. |
 | **Git and GitHub** | Version control and team collaboration. |
@@ -88,7 +89,7 @@ Students likewise lack a convenient means of assessing the consequences of a dec
 ## Team Members and Roles
 
 **Team name:** Voltes Five (Team 5) · **Section:** CS-2105
-**Instructor:** Ms. Fatima Marie P. Agdon, MSCS
+**Instructor:** Sir Glenn Guinoban
 
 | No. | SR-Code | Name | Role and responsibilities |
 | --- | --- | --- | --- |
