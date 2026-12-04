@@ -89,7 +89,7 @@ To develop a Java-based application that helps college students organize, priori
 ## Team Members and Roles
 
 **Team name:** Voltes Five (Team 5) · **Section:** CS-2105
-**Instructor:** Sir Glenn Guinoban
+**Instructor:** Ms. FATIMA MARIE P. AGDON, MSCS
 
 | No. | SR-Code | Name | Role and responsibilities |
 | --- | --- | --- | --- |
