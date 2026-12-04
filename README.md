@@ -14,8 +14,7 @@ College of Informatics and Computing Sciences
 
 StudyBuddy is a Java-based desktop application with a graphical user interface that consolidates a student's subjects, tasks, deadlines, and study sessions in a single planner. Each task is classified as an assignment, quiz, exam, or reading, and is recorded with a deadline, estimated study hours, and a difficulty level.
 
-Using these data, StudyBuddy:
-
+StudyBuddy:
 - ranks every pending task with a rule-based priority score,
 - builds a day-by-day study schedule from the hours the student has available,
 - warns about tasks that are near or past their deadline,
